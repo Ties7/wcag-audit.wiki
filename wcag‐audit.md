@@ -18,3 +18,11 @@ Dit is op te lossen door simpelweg de knoppen en links verder uit elkaar te hale
 * Heading elements are not in a sequentially-descending order
 De volgorde van H1, H2, H3 entc, zijn niet op volgorde. 
 Dit kan je oplossen door de code te kopieren van bijvoorbeeld het H3 element en die onder het H2 element te zetten.
+
+## Goede uitkomsten
+Hier een paar voorbeelden uitgelegd van goede uitkomsten uit lighthouse:
+
+* Lists contain only <li> elements and script supporting elements (<script> and <template>).
+* List items (<li>) are contained within <ul>, <ol> or <menu> parent elements
+* <html> element has a [lang] attribute
+* [aria-hidden="true"] elements do not contain focusable descendents
