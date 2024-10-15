@@ -22,7 +22,7 @@ Dit kan je oplossen door de code te kopieren van bijvoorbeeld het H3 element en 
 ## Goede uitkomsten
 Hier een paar voorbeelden uitgelegd van goede uitkomsten uit lighthouse:
 
-* Lists contain only (<li>) elements and script supporting elements (<script> and <template>).
+* Lists contain only ```<li> elements and script supporting elements (<script> and <template>).
 * List items (<li>) are contained within <ul>, <ol> or <menu> parent elements.
 * <html> element has a [lang] attribute.
 * [aria-hidden="true"] elements do not contain focusable descendents.
