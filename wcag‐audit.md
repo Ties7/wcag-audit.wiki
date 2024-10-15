@@ -20,7 +20,7 @@ De volgorde van H1, H2, H3 entc, zijn niet op volgorde.
 Dit kan je oplossen door de code te kopieren van bijvoorbeeld het H3 element en die onder het H2 element te zetten.
 
 ## Goede uitkomsten
-Hier een paar voorbeelden uitgelegd van goede uitkomsten uit lighthouse:
+Hier een paar voorbeelden van goede uitkomsten:
 
 * Lists contain only ```<li>``` elements and script supporting elements ```<script>``` and ```<template>```.
 * List items ```<li>``` are contained within ```<ul>```, ```<ol>``` or ```<menu>``` parent elements.
