@@ -1,6 +1,8 @@
 ![Schermopname (12)](https://github.com/user-attachments/assets/95724f54-fe72-42bb-b0ac-80845de2358c)
 Ik heb de website van mijn vaders werk bekeken.
 
+#Lighthouse
+
 Het volgende heb ik allemaal gevonden:
 ## problemen
 * Background and foreground colors do not have a sufficient contrast ratio.
@@ -26,3 +28,5 @@ Hier een paar voorbeelden van goede uitkomsten:
 * List items ```<li>``` are contained within ```<ul>```, ```<ol>``` or ```<menu>``` parent elements.
 * ```<html>``` element has a ```[lang]``` attribute.
 * ```[aria-hidden="true"]``` elements do not contain focusable descendents.
+
+#Manually Check
