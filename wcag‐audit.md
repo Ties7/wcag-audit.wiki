@@ -30,3 +30,23 @@ Hier een paar voorbeelden van goede uitkomsten:
 * ```[aria-hidden="true"]``` elements do not contain focusable descendents.
 
 # Manually Check
+
+* Interactive controls are keyboard focusable
+Met tab kan je alle links en buttons gebruiken.
+* Interactive elements indicate their purpose and state
+Een screen reader werkt goed totdat hij bij een bepaalde sectie kwam waar 5 verschillende stappen staan die elk naar een andere pagina leiden. De zinnen bevatten per woord een los a'tje waardoor alles los word uitgesproken. Heel dom hoe ze dat hebben gedaan.
+* The page has a logical tab order
+Dat is het zeker, je krijgt eerst belangrijke dingen om te navigeren en daarna kom je bij dingen als bijvoorbeeld links en buttons die minder belangrijk zijn.
+* Visual order on the page follows DOM order
+Ja dat doet het, bij het tabben word steeds alles in goede volgorde gehighlight.
+* User focus is not accidentally trapped in a region
+Overal waar je komt op de website kan je gemakkelijk uit tabben.
+* The user's focus is directed to new content added to the page
+Nee, als je op Formulieren drukt, dan klapt er een menu uit maar blijf je met je screenreader nog steeds op Formulieren en niet automatisch op de nieuwe content.
+* HTML5 landmark elements are used to improve navigation
+Ja de belangrijkste elementen staan in dingen als ```<header>```, ```<nav>```, ```<main>```, ```<footer>```.
+* Offscreen content is hidden from assistive technology
+Dingen die onzichtbaar zijn worden zover ik heb getest neit uitgesproken door de screenreader.
+* Custom controls have associated labels
+* Custom controls have ARIA roles
+Er word niet gebruik gemaakt van roles waardoor je dingen als je blind bent niet ff snel kan skippen.
